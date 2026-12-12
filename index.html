@@ -3,11 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Advent of AI Slop entry</title>
-    <meta name="description" content="Made for Advent of AI Slop, December 2026." />
+    <title>Critique of Pure Football</title>
+    <meta name="description" content="Ancients against Moderns, six a side, in pixels. Zeno never quite reaches the ball, Descartes doubts it, Socrates wins it by asking questions, and Kant has the whistle. It plays itself, or you can take the Ancients." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="My Advent of AI Slop entry" />
-    <meta property="og:description" content="Made for Advent of AI Slop, December 2026." />
+    <meta property="og:title" content="Critique of Pure Football" />
+    <meta property="og:description" content="Ancients against Moderns, six a side, in pixels. Zeno never quite reaches the ball, Descartes doubts it, Socrates wins it by asking questions, and Kant has the whistle. It plays itself, or you can take the Ancients." />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -16,7 +16,19 @@
   </head>
   <body>
     <!-- day: the day of December this was made for, 1 to 24. name: the title of that day. -->
-    <advent-badge day="1" name="Living fishtank"></advent-badge>
-    <main id="app"></main>
+    <advent-badge day="12" name="Philosophers fighting"></advent-badge>
+    <main>
+      <canvas id="pitch" aria-label="A football match seen from above: six ancient philosophers against six modern ones, with Kant as referee."></canvas>
+      <canvas id="words" aria-hidden="true"></canvas>
+      <header>
+        <h1>Critique of Pure Football</h1>
+        <p id="score">Ancients <b id="sa">0</b> : <b id="sm">0</b> Moderns <span id="clock">0'</span></p>
+        <button id="sound" type="button" aria-pressed="false">sound off</button>
+      </header>
+      <footer>
+        <p id="news" aria-live="polite"></p>
+        <p id="hint">arrow keys and space: you play for the Ancients</p>
+      </footer>
+    </main>
   </body>
 </html>
